@@ -1,0 +1,35 @@
+.color-input {
+  position: relative;
+}
+
+.color-input__row {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--spacing-03);
+}
+
+.color-input__swatch {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: var(--global-border-radius-medium, 4px);
+  border: 1px solid var(--border-gray-default);
+  cursor: pointer;
+  padding: 0;
+  align-self: flex-end;
+  margin-bottom: 2px;
+}
+
+.color-input__field {
+  flex: 1;
+  min-width: 0;
+}
+
+.color-input__popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 200;
+  box-shadow: var(--fds-shadow-lg);
+  border-radius: var(--global-border-radius-medium, 4px);
+}
